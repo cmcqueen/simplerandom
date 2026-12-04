@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "simplerandom"
-version = "0.13.8"
+version = "1.0.0"
 authors = [
   { name = "Craig McQueen", email = "craig@mcqueen.au" },
 ]
